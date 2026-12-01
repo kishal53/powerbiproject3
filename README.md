@@ -260,11 +260,20 @@ Access the project explanation video:
 
 📸 Screenshots
 
-Screenshot 1 — Deposits v/s Target ![Deposits vs Target](screenshots/pr3_page1.png)
+Screenshot 1 — Deposits v/s Target !
 
-Screenshot 2 — Loan Portfolio ![Loan Portfolio](screenshots/pr3_page2.png)
 
-Screenshot 3 — Branch Performance ![Branch Performance](screenshots/pr3_page3.png)
+<img width="518" height="342" alt="page 1" src="https://github.com/user-attachments/assets/04f5455b-9bff-4abd-8a55-0a13aaa778ae" />
+
+
+Screenshot 2 — Loan Portfolio !
+
+<img width="523" height="352" alt="page 2" src="https://github.com/user-attachments/assets/9eaf63c4-085f-4311-9808-d292b4bf14ff" />
+
+Screenshot 3 — Branch Performance !
+
+<img width="522" height="341" alt="page 3" src="https://github.com/user-attachments/assets/3523272a-8a18-4e42-a7c6-d499099a5a9d" />
+
 
 Made with ❤️ and ☕
 
