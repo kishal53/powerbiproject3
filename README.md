@@ -256,7 +256,7 @@ Tool: Microsoft Power BI Desktop.
 
 Access the project explanation video:
 
-📂 Open HDFC Bank Project Explanation on Google Drive ← replace with your link
+📂 https://drive.google.com/file/d/1uqop8iXThaurBJx9q393oLw3F2oXwS3J/view?usp=sharing
 
 📸 Screenshots
 
